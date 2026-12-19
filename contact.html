@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Visit Somalia to plan your tour.">
+  <title>Contact | Visit Somalia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Visit Somalia home">
+        <svg class="brand-sun" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5"></circle><path d="M16 2v4M16 26v4M2 16h4m20 0h4M6.1 6.1 9 9m14 14 2.9 2.9m0-19.8L23 9M9 23l-2.9 2.9"></path></svg>
+        <span>VISIT <b>SOMALIA</b></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="travel-info.html">Travel Info</a><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a class="button button-small header-cta" href="#booking">Plan Your Trip</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro"><div class="page-width"><p class="breadcrumbs"><a href="index.html">Home</a> / Contact</p><h1>Book a tour</h1><p>Tell us where you want to go and we will plan it for you.</p></div></section>
+    <div class="page-width contact-content">
+      <section class="contact-cards" aria-label="Contact details">
+        <article class="contact-card"><span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"></path></svg></span><div><h2>Call or WhatsApp</h2><p>+252 [PHONE]</p></div></article>
+        <article class="contact-card"><span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg></span><div><h2>Email</h2><p>tours@[EMAIL]</p></div></article>
+        <article class="contact-card"><span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><div><h2>Office</h2><p>Lido Beach Road, Mogadishu</p></div></article>
+      </section>
+
+      <section class="booking-layout" id="booking">
+        <form class="booking-form" action="#" method="get">
+          <h2>Tour booking form</h2>
+          <label for="full-name">Full name</label>
+          <input id="full-name" name="name" type="text" autocomplete="name" required>
+
+          <label for="phone">Phone or WhatsApp</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+252" required>
+
+          <div class="form-row">
+            <div><label for="destination">Destination</label><select id="destination" name="destination"><option>Liido Beach</option><option>Laas Geel</option><option>Berbera</option><option>Jazeera Beach</option></select></div>
+            <div><label for="people">Number of people</label><select id="people" name="people"><option>2 people</option><option>1 person</option><option>3 people</option><option>4 people</option><option>5 or more</option></select></div>
+          </div>
+
+          <div class="form-row">
+            <div><label for="start-date">Start date</label><input id="start-date" name="date" type="date" required></div>
+            <div><label for="days">Days</label><select id="days" name="days"><option>3 days</option><option>1 day</option><option>2 days</option><option>4 days</option><option>5 days</option><option>1 week</option></select></div>
+          </div>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+          <button class="button" type="submit">Request Booking</button>
+          <p class="form-note">Student project demo: this form does not send a booking.</p>
+        </form>
+
+        <div class="booking-aside">
+          <svg class="map-art" viewBox="0 0 600 480" role="img" aria-label="Illustrated map of Mogadishu near the coast">
+            <rect width="600" height="480" fill="#e9efe5"></rect><path d="M454 0h146v480H502q-23-74-22-145t-21-124z" fill="#a9cce7"></path>
+            <g fill="none" stroke="#fff" stroke-width="11">
+              <path d="M25 0 8 480M116 0l-9 480M211 0l4 480M306 0l11 480M401 0l17 480"></path>
+              <path d="M0 74h490M0 160h487M0 247h488M0 334h490M0 421h500"></path>
+            </g>
+            <rect x="285" y="90" width="150" height="90" fill="#c9d0d1"></rect>
+            <path d="m0 281 475-63" stroke="#f4c54b" stroke-width="13"></path>
+            <path d="M300 190c0-21 17-38 38-38s38 17 38 38c0 29-38 67-38 67s-38-38-38-67z" fill="#d9363b"></path><circle cx="338" cy="189" r="13" fill="#fff"></circle>
+          </svg>
+          <section class="office-hours">
+            <h2>Office hours</h2>
+            <p><span>Saturday – Thursday</span><strong>8:00 – 18:00</strong></p>
+            <p><span>Friday</span><strong>Closed</strong></p>
+          </section>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-about"><a class="brand" href="index.html"><span>VISIT <b>SOMALIA</b></span></a><p>Beaches, history and warm hospitality on the Horn of Africa.</p></div>
+      <div class="footer-column"><h2>Pages</h2><a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="travel-info.html">Travel Info</a><a href="contact.html">Contact</a></div>
+      <div class="footer-column"><h2>Contact</h2><span>Lido Beach Road, Mogadishu</span><span>+252 [PHONE]</span><span>info@[EMAIL]</span></div>
+      <p class="copyright">Student practice project · Visit Somalia 2026</p>
+      <p class="photo-credits">Some photos supplied by the site owner. <a href="https://commons.wikimedia.org/wiki/File:Laas_Geel.jpg" target="_blank" rel="noopener noreferrer">Laas Geel</a> photo: Abdullah Geelah, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Berbera_city,_Somaliland.jpg" target="_blank" rel="noopener noreferrer">Berbera</a> photo: Siirski, public domain.</p>
+    </div>
+  </footer>
+</body>
+</html>
